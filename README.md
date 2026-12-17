@@ -92,3 +92,65 @@ Today I learned conditional statements in C and practised decision-making using 
 
 *Consistency matters. Learning one concept and practising it through multiple programs every day.*
 
+# Day 3 – C Programming: Loops
+
+## Overview
+
+Today I learned loops in C and practised repeating statements using `for` and `while` loops.
+
+## Topics Covered
+
+- Introduction to loops
+- Loop initialization, condition and update
+- `for` loop
+- `while` loop
+- Difference between `for` and `while`
+- Entry-controlled loops
+- Infinite loops
+- Nested loops
+- `break` statement
+- `continue` statement
+
+## Programs Completed
+
+1. Print numbers from 1 to 10.
+2. Print numbers from 10 to 1.
+3. Print even numbers from 1 to 100.
+4. Print odd numbers from 1 to 100.
+5. Find the sum of first N natural numbers.
+6. Print the multiplication table of a given number.
+7. Find the factorial of a number.
+8. Count the number of digits in an integer.
+
+## Key Learnings
+
+- Loops help execute statements repeatedly.
+- `for` loops are useful when the number of iterations is known.
+- `while` loops repeat as long as a condition is true.
+- `i++` increments a variable by one.
+- `i--` decrements a variable by one.
+- Nested loops allow one loop inside another.
+- `break` terminates a loop.
+- `continue` skips the current iteration.
+
+## Practice
+
+- Practised basic loop-based programs.
+- Used loops for calculations and number processing.
+- Tested programs with different inputs.
+- Practised HackerRank For Loop and While Loop challenges.
+
+## Progress
+
+- [x] Learned loop fundamentals.
+- [x] Practised 8 basic programs.
+- [x] Practised additional loop challenges.
+- [x] Revised all programs independently.
+
+## Next Goal
+
+**Day 4 – Functions in C**
+
+---
+
+*Building programming fundamentals through consistent practice, one day at a time.*
