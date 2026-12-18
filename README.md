@@ -154,3 +154,68 @@ Today I learned loops in C and practised repeating statements using `for` and `w
 ---
 
 *Building programming fundamentals through consistent practice, one day at a time.*
+# Day 4 – C Programming: Functions
+
+## Overview
+
+Today I learned about functions in C and practised writing reusable code by dividing programs into smaller, manageable tasks.
+
+## Topics Covered
+
+- Introduction to functions
+- Function declaration (prototype)
+- Function definition
+- Function calling
+- Parameters and arguments
+- Return types and return values
+- Functions with arguments and return values
+- Functions without return values (`void`)
+- Call by value
+- Local and global variables
+- Introduction to recursion
+
+## Programs Completed
+
+1. Write a function to add two numbers.
+2. Write a function to find the square of a number.
+3. Write a function to find the largest of two numbers.
+4. Write a function to check whether a number is even or odd.
+5. Write a function to calculate the factorial of a number.
+6. Write a function to check whether a number is prime.
+7. Write a function to calculate the power of a number.
+8. Write a function to find the sum of digits of a number.
+
+## Key Learnings
+
+- Functions help divide a program into reusable blocks.
+- Function prototypes declare functions before they are used.
+- Parameters receive values passed through function calls.
+- The `return` statement sends a result back to the calling function.
+- `void` functions do not return a value.
+- Functions can contain loops and conditional statements.
+- Call by value passes a copy of a variable to a function.
+- Recursion occurs when a function calls itself.
+
+## Practice
+
+- Practised 8 function-based C programs.
+- Used functions with different return types.
+- Combined functions with loops and conditional statements.
+- Tested programs with different inputs.
+- Practised the HackerRank C Functions topic.
+
+## Progress
+
+- [x] Learned function fundamentals.
+- [x] Practised 8 basic programs.
+- [x] Used parameters and return values.
+- [ ] Revise all programs independently.
+- [ ] Practise additional recursion challenges.
+
+## Next Goal
+
+**Day 5 – Arrays and Strings in C**
+
+---
+
+*Learning to write clean, reusable and structured code, one day at a time.*
