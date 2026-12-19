@@ -209,8 +209,8 @@ Today I learned about functions in C and practised writing reusable code by divi
 - [x] Learned function fundamentals.
 - [x] Practised 8 basic programs.
 - [x] Used parameters and return values.
-- [ ] Revise all programs independently.
-- [ ] Practise additional recursion challenges.
+- [x] Revise all programs independently.
+- [x] Practise additional recursion challenges.
 
 ## Next Goal
 
@@ -219,3 +219,96 @@ Today I learned about functions in C and practised writing reusable code by divi
 ---
 
 *Learning to write clean, reusable and structured code, one day at a time.*
+
+# Day 5 – C Programming: Arrays and Strings
+
+## Overview
+
+Today I learned about arrays and strings in C. I practised storing multiple values in arrays, accessing elements using indexes, and performing different string operations.
+
+## Topics Covered
+
+### Arrays
+
+- Introduction to arrays
+- Array declaration and initialization
+- Accessing array elements using indexes
+- Array indexing (starts from 0)
+- Taking array input using `scanf()`
+- Printing array elements using loops
+- Finding array size using `sizeof`
+- One-dimensional arrays
+- Introduction to two-dimensional arrays
+
+### Strings
+
+- Introduction to strings in C
+- String declaration and initialization
+- Null character (`'\0'`)
+- Taking string input using `scanf()`
+- Reading a complete line using `fgets()`
+- Printing strings using `printf()`
+- String library (`string.h`)
+- `strlen()` – Find string length
+- `strcpy()` – Copy a string
+- `strcat()` – Join strings
+- `strcmp()` – Compare strings
+
+## Programs Completed
+
+### Array Programs
+
+1. Read and print array elements.
+2. Find the sum of array elements.
+3. Find the average of array elements.
+4. Find the largest element in an array.
+5. Find the smallest element in an array.
+6. Search for an element in an array.
+7. Reverse an array.
+8. Count even and odd elements in an array.
+
+### String Programs
+
+9. Find string length without using `strlen()`.
+10. Reverse a string.
+11. Check whether a string is a palindrome.
+12. Count vowels and consonants in a string.
+
+## Key Learnings
+
+- Arrays store multiple values of the same data type.
+- Array indexing starts from zero.
+- Loops help access and process array elements.
+- Strings are character arrays ending with `'\0'`.
+- `fgets()` can read strings containing spaces.
+- `strlen()` calculates string length.
+- `strcpy()`, `strcat()` and `strcmp()` perform common string operations.
+- Arrays and strings are important foundations for DSA.
+
+## Practice
+
+- Practised 8 array programs.
+- Practised 4 string programs.
+- Used loops and conditional statements with arrays.
+- Performed basic string operations.
+- Practised HackerRank Arrays and Strings topics.
+
+## Progress Checklist
+
+- [x] Learned array fundamentals.
+- [x] Learned string fundamentals.
+- [x] Practised all 8 array programs.
+- [x] Practised all 4 string programs.
+- [x] Understood important string library functions.
+- [x] Revised all programs independently.
+- [x] Uploaded programs to GitHub.
+
+## Next Goal
+
+**Day 6 – Structures, Unions, Storage Classes, Preprocessor, Variadic Functions, Bitwise Operators and Command-Line Arguments.**
+
+---
+
+*Building strong programming fundamentals, one day at a time.*
+
+
